@@ -8,7 +8,7 @@
 const scenes = {
   view_01: {
     title: "01 ",
-    image: "assets/panoramas/01.webp",
+    image: "https://cdn.jsdelivr.net/gh/Gautam4513/colorstone360@main/assets/panoramas/01.webp",
     planPosition: { x: 75, y: 63 },
     initialView: { yaw: 0, pitch: 0, hfov: 100 },
     hotspots: [
@@ -20,7 +20,7 @@ const scenes = {
   },
   view_02: {
     title: "02 ",
-    image: "assets/panoramas/02.webp",
+    image: "https://cdn.jsdelivr.net/gh/Gautam4513/colorstone360@main/assets/panoramas/02.webp",
     planPosition: { x: 62, y: 68
      },
     initialView: { yaw: 0, pitch: 0, hfov: 100 },
@@ -33,7 +33,7 @@ const scenes = {
   },
   view_03: {
     title: "03 ",
-    image: "assets/panoramas/03.webp",
+    image: "https://cdn.jsdelivr.net/gh/Gautam4513/colorstone360@main/assets/panoramas/03.webp",
     planPosition: { x: 52, y: 68
     },
     initialView: { yaw: 0, pitch: 0, hfov: 100 },
@@ -46,7 +46,7 @@ const scenes = {
   },
   view_04: {
     title: "04 ",
-    image: "assets/panoramas/04.webp",
+    image: "https://cdn.jsdelivr.net/gh/Gautam4513/colorstone360@main/assets/panoramas/04.webp",
     planPosition: { x: 40, y: 68},
     initialView: { yaw: 0, pitch: 0, hfov: 100 },
     hotspots: [
@@ -58,7 +58,7 @@ const scenes = {
   },
   view_05: {
     title: "05 ",
-    image: "assets/panoramas/05.webp",
+    image: "https://cdn.jsdelivr.net/gh/Gautam4513/colorstone360@main/assets/panoramas/05.webp",
     planPosition: { x: 30, y: 68},
     initialView: { yaw: 0, pitch: 0, hfov: 100 },
     hotspots: [
@@ -69,7 +69,7 @@ const scenes = {
   },
   view_06: {
     title: "06 ",
-    image: "assets/panoramas/06.webp",
+    image: "https://cdn.jsdelivr.net/gh/Gautam4513/colorstone360@main/assets/panoramas/06.webp",
     planPosition: { x: 20, y: 53},
     initialView: { yaw: 0, pitch: 0, hfov: 100 },
     hotspots: [
@@ -79,7 +79,7 @@ const scenes = {
   },
   view_07: {
     title: "07 ",
-    image: "assets/panoramas/07.webp",
+    image: "https://cdn.jsdelivr.net/gh/Gautam4513/colorstone360@main/assets/panoramas/07.webp",
     planPosition: { x: 30, y: 36},
     initialView: { yaw: 0, pitch: 0, hfov: 100 },
     hotspots: [
@@ -90,7 +90,7 @@ const scenes = {
   },
   view_08: {
     title: "08 ",
-    image: "assets/panoramas/08.webp",
+    image: "https://cdn.jsdelivr.net/gh/Gautam4513/colorstone360@main/assets/panoramas/08.webp",
     planPosition: { x: 40, y: 36},
     initialView: { yaw: 0, pitch: 0, hfov: 100 },
     hotspots: [
@@ -102,7 +102,7 @@ const scenes = {
   },
   view_09: {
     title: "09 ",
-    image: "assets/panoramas/09.webp",
+    image: "https://cdn.jsdelivr.net/gh/Gautam4513/colorstone360@main/assets/panoramas/09.webp",
     planPosition: { x: 52, y: 36},
     initialView: { yaw: 0, pitch: 0, hfov: 100 },
     hotspots: [
@@ -114,7 +114,7 @@ const scenes = {
   },
   view_10: {
     title: "10 ",
-    image: "assets/panoramas/10.webp",
+    image: "https://cdn.jsdelivr.net/gh/Gautam4513/colorstone360@main/assets/panoramas/10.webp",
     planPosition: { x: 62, y: 36},
     initialView: { yaw: 0, pitch: 0, hfov: 100 },
     hotspots: [
@@ -126,7 +126,7 @@ const scenes = {
   },
   view_11: {
     title: "11 ",
-    image: "assets/panoramas/11.webp",
+    image: "https://cdn.jsdelivr.net/gh/Gautam4513/colorstone360@main/assets/panoramas/11.webp",
     planPosition: { x: 77, y: 54},
     initialView: { yaw: 0, pitch: 0, hfov: 100 },
     hotspots: [
@@ -138,7 +138,7 @@ const scenes = {
   },
   view_12: {
     title: "12 ",
-    image: "assets/panoramas/12.webp",
+    image: "https://cdn.jsdelivr.net/gh/Gautam4513/colorstone360@main/assets/panoramas/12.webp",
     planPosition: { x: 70, y: 45},
     initialView: { yaw: 0, pitch: 0, hfov: 100 },
     hotspots: [
