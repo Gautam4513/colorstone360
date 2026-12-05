@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <title>Eleven Dot Pvt. Ltd. | Virtual Site Tour</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Eleven Dot Pvt. Ltd. home">
+        <span class="brand-logo-wrap">
+          <img class="brand-logo" src="assets/logo.png" alt="">
+          <span class="brand-logo-fallback" aria-hidden="true">11<span>DOT</span></span>
+        </span>
+        <span class="brand-name">Eleven Dot Pvt. Ltd.</span>
+      </a>
+      <div class="intro">
+        <h1>Explore the <em>site.</em></h1>
+        <p class="intro-copy">Select a camera point to step inside and explore the space in 360°.</p>
+      </div>
+    </header>
+
+    <main class="content">
+      <section id="plan-screen" class="screen plan-screen" aria-label="Site plan">
+        <div class="plan-stage">
+          <div class="plan-glow"></div>
+          <div class="plan-frame">
+            <div class="plan-float">
+              <img id="site-plan" src="assets/panoramas/floor.png" alt="Top view site plan with interactive camera positions">
+              <div id="plan-fallback" class="plan-fallback">
+                <span class="fallback-cross">＋</span>
+                <strong>YOUR SITE PLAN GOES HERE</strong>
+                <small>Add your rendered top view as <code>assets/site-plan.jpg</code></small>
+              </div>
+              <div id="camera-markers" class="camera-markers" aria-label="Camera positions"></div>
+            </div>
+          </div>
+          <div class="plan-shadow" aria-hidden="true"></div>
+          <span id="camera-count" class="visually-hidden" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <section id="tour-screen" class="screen tour-screen hidden" aria-label="360 degree site tour">
+        <div class="tour-heading">
+          <a id="home-button" class="viewer-home" href="/" aria-label="Home"><span aria-hidden="true">⌂</span> Home</a>
+          <div class="tour-location"><span class="eyebrow">YOU ARE EXPLORING</span><h2 id="scene-title">01 / Entrance</h2></div>
+        </div>
+        <div class="viewer-wrap">
+          <div id="panorama" aria-label="360 degree panoramic view"></div>
+          <div class="viewer-top-label">360° PANORAMIC VIEW</div>
+          <div class="viewer-bottom-hint">DRAG TO LOOK AROUND</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" aria-label="Contact information">
+      <a class="footer-brand" href="https://elevendotdesign.com/" target="_blank" rel="noopener">
+        <span class="brand-logo-wrap footer-logo-wrap">
+          <img class="brand-logo" src="assets/logo.png" alt="">
+          <span class="brand-logo-fallback" aria-hidden="true">11<span>DOT</span></span>
+        </span>
+        <!-- <span class="footer-website">elevendotdesign.com</span> -->
+      </a>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
